@@ -7,16 +7,16 @@
   "requires": "1.0.0",
   "componentApi": 1,
   "name": {
-    "zh-CN": "图灵镜 · 瑞士",
-    "en-US": "Turing Mirror · Swiss",
-    "ja-JP": "Turing Mirror・スイス"
+    "zh-CN": "TRM · 瑞士",
+    "en-US": "TRM · Swiss",
+    "ja-JP": "TRM・スイス"
   },
   "description": {
     "zh-CN": "简洁的瑞士扁平风格，浅色、圆角、带几何小动画。",
     "en-US": "A clean Swiss flat style with light colors, rounded corners and small geometric animations.",
     "ja-JP": "明るい色と角丸、小さな幾何学アニメーションを使った、すっきりしたスイス風フラットデザインです。"
   },
-  "author": "Turing Mirror Software",
+  "author": "Project TRM",
   "canvas": { "width": 1920, "height": 1080 },
   "fonts": [
     { "family": "Alibaba PuHuiTi", "weight": 300, "src": "fonts/Alibaba-PuHuiTi-Light.otf" },
