@@ -2,7 +2,7 @@
 
 [中文](README.md) | English | [日本語](README_ja.md)
 
-A live streaming overlay for Turing Mirror, made for OBS. Use the control panel to change text in real time, switch between scenes such as starting, be right back and ending, save presets, and switch between UI packs of different styles in the UI library.
+A live streaming overlay for Project TRM, made for OBS. Use the control panel to change text in real time, switch between scenes such as starting, be right back and ending, save presets, and switch between UI packs of different styles in the UI library.
 
 ## Getting started
 
